@@ -1,6 +1,6 @@
-# U**niversidad Técnica Particular de Loja**
+# Universidad Técnica Particular de Loja
 
- _**Computación**_
+_**Computación**_
 
 ___1° Ciclo___
 
