@@ -56,6 +56,48 @@
 
 ![image](https://user-images.githubusercontent.com/115769565/196004725-0f632070-441f-4b95-b654-71c05f2dd600.png)
 
+5.Luego ejecutamos el  archivo descargado y seguimos los pasos para finalizar la instalación
+
+![image](https://user-images.githubusercontent.com/115769565/196058829-317be7e7-fbfe-4319-9ad8-451398cee37e.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062411-816bd115-a5a4-4cc6-b754-241776d6ab3e.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062419-82136838-83f5-4c47-9b8e-5088f75dcedb.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062427-a5051b15-93be-43ab-8692-eb990a0618b9.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062431-a395d4c5-6230-4e5f-bc65-f9cda360e8f4.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062446-0169579b-0b60-45b8-b38d-c077ea33d46d.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062487-d6d433dd-aa4c-4955-ac04-ca00a3e15480.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062507-ffbe6ffc-9f52-4a73-a445-e2cd24776af9.png)
+
+y finalizamos la instalación y ya estaría listo
+
+![image](https://user-images.githubusercontent.com/115769565/196062575-25b299f8-1689-4c5a-977d-90606ec5837c.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196062598-e570a0a0-54c6-4b83-afe1-ca1ece65d27c.png)
 
 * ## _**PYTHON**_
+
+1.Primero ingresamos a la pagina de python
+
+![image](https://user-images.githubusercontent.com/115769565/196063113-c797de22-d86c-4e69-b6cb-f4fbf3f87a82.png)
+
+
+2.Ahora vamos a la sección de Down load y escogemos nuestro S.O.
+
+![image](https://user-images.githubusercontent.com/115769565/196063105-aaf07488-9296-418b-af0b-2ea479755d94.png)
+
+3.Escogemos la opción acorde a nuestra pc y descargamos
+
+![image](https://user-images.githubusercontent.com/115769565/196063379-125363a1-1b1e-496d-8c07-28119f4a30f2.png)
+
+4.Instalamos python y seguimos los pasos correspondientes para finalizar la descarga
+
+![image](https://user-images.githubusercontent.com/115769565/196063708-124a5443-720a-4daa-82de-ddc3aca4a433.png)
+
+![image](https://user-images.githubusercontent.com/115769565/196063715-94b3a67c-d73b-46a2-be97-0117a65a1692.png)
 
