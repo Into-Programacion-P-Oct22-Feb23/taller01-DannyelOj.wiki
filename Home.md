@@ -101,3 +101,5 @@ y finalizamos la instalación y ya estaría listo
 
 ![image](https://user-images.githubusercontent.com/115769565/196063715-94b3a67c-d73b-46a2-be97-0117a65a1692.png)
 
+![image](https://user-images.githubusercontent.com/115769565/196063806-cadf656b-0acd-4e3a-aaad-80ac175fe777.png)
+
